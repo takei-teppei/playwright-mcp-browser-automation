@@ -1,5 +1,7 @@
 # NL Browser Automation - 自然言語ブラウザ自動化
 
+[English version (README.en.md)](./README.en.md)
+
 自然言語（日本語）でブラウザ操作を指示するだけで、AIエージェントが Playwright MCP を通じてブラウザを自動操作するデモアプリケーション。
 
 **外部API課金不要** — Ollama（ローカルLLM）を使用するため、すべてローカルで完結します。
